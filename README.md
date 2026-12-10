@@ -1,47 +1,26 @@
 # Microsoft SharePoint Framework Training Module - Extend the SharePoint user interface with SharePoint Framework extensions
 
+> [!IMPORTANT]
+> This repository is archived and no longer maintained.
+> Find the module's resources here instead:
+>
+> - **Code samples:** [mslearn-module-extensions](https://github.com/pnp/sp-dev-fx-extensions/tree/main/tutorials/mslearn-module-extensions) in the PnP [sp-dev-fx-extensions](https://github.com/pnp/sp-dev-fx-extensions) repository
+> - **Hands-on exercises:** [Microsoft Learn module](https://learn.microsoft.com/training/modules/sharepoint-spfx-extensions)
+> - **Slides:** the slide decks remain in this repository
+>
+> See the [version history](#version-history) for details.
+
 This module will introduce you to extending the SharePoint user interface with extensions.
-
-> This module is also published as a Microsoft Learn module: [Enable SharePoint Framework Web Part Configuration with Property Panes](https://learn.microsoft.com/training/modules/sharepoint-spfx-extensions)
-
-## Lab - Extend the SharePoint user interface with SharePoint Framework extensions
-
-The lab for this module is available in multiple units within the associated Microsoft Learn module. Use the following links to jump to the specific unit. Each Microsoft Learn unit represents a different lab exercise & demo in the presentation.
-
-- [Exercise - Create an application customizer extension](https://learn.microsoft.com/training/modules/sharepoint-spfx-extensions/3-exercise-application-customizer)
-
-  In this exercise, you'll create a SharePoint Framework (SPFx) application customizer extension.
-
-- [Exercise - Create a field customizer extension](https://learn.microsoft.com/training/modules/sharepoint-spfx-extensions/5-exercise-field-customizer)
-
-  In this exercise, you'll create a SharePoint Framework (SPFx) field customizer extension that will display a colored bar in a column with a percentage of the bar filled depending on the value in the field.
-
-- [Exercise - Customize lists with command set extensions](https://learn.microsoft.com/training/modules/sharepoint-spfx-extensions/7-exercise-command-set-customizer)
-
-  In this exercise, you'll create a SharePoint Framework (SPFx) command set extension that will display custom buttons in a SharePoint list.
-
-## Demos
-
-- [Create an application customizer extension](./Demos/01-appcustomizer)
-- [Create a field customizer extension](./Demos/02-fieldcustomizer)
-- [Customize lists with command set extensions](./Demos/03-listviewcommandset)
 
 ## Watch the Module - Video
 
 This module has been recorded and is available in the SharePoint Development YouTube channel: [SharePoint Framework Training - Developing with the SharePoint Framework: Extend the SharePoint user interface with SharePoint Framework extensions](https://www.youtube.com/watch?v=85DlxhbIK9I&list=PLR9nK3mnD-OV-RPXQ3Lco845qoEy7VJoc)
 
-## Contributors
-
-| Roles                | Author(s)                                                                                                      |
-| -------------------- | -------------------------------------------------------------------------------------------------------------- |
-| Lab Manuals / Slides | Andrew Connell (Microsoft MVP, [Voitanos](//github.com/voitanos)) [@andrewconnell](//github.com/andrewconnell) |
-| QA                   | Rob Windsor (Microsoft MVP) [@rob-windsor](//github.com/rob-windsor)                                           |
-| Sponsor / Support    | Vesa Juvonen (Microsoft) [@VesaJuvonen](//github.com/VesaJuvonen)                                              |
-
 ## Version history
 
 | Version |       Date        |                      Comments                      |
 | ------- | ----------------- | -------------------------------------------------- |
+| 1.24    | December 9, 2026  | Archived; code samples moved to PnP sp-dev-fx-extensions |
 | 1.23    | May 25, 2026      | FY2026Q4 content refresh; update to SPFx v1.23.0   |
 | 1.20    | December 13, 2024 | FY2025Q2 content refresh; update to SPFx v1.20.0   |
 | 1.19    | June 13, 2024     | FY2024Q4 content refresh; update to SPFx v1.19.0   |
