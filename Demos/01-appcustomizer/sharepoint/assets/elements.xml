@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
-    <CustomAction
-        Title="HelloAppCustomizer"
-        Location="ClientSideExtension.ApplicationCustomizer"
-        ClientSideComponentId="39046d98-bc1e-4e33-9161-bf7980c2d52b"
-        ClientSideComponentProperties="{&quot;testMessage&quot;:&quot;Test message&quot;}">
-    </CustomAction>
-</Elements>
